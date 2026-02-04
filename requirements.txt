@@ -4,3 +4,6 @@ scikit-learn
 matplotlib
 fpdf
 reportlab
+plotly
+numpy
+Pillow
